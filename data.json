@@ -1,0 +1,380 @@
+[
+  {
+    "titulo": "Código Limpo: Habilidades Práticas de Software Ágil",
+    "volume": "Único",
+    "ano de lançamento": "2008",
+    "sinopse": "Um guia essencial que ensina desenvolvedores a escreverem códigos que não apenas funcionem, mas que sejam legíveis, sustentáveis e fáceis de manter.",
+    "autor(a)": "Robert C. Martin",
+    "nomeSerie": "Programação Prática",
+    "genero": [
+      "tecnologia",
+      "programação",
+      "desenvolvimento"
+    ]
+  },
+  {
+    "titulo": "O Design do Dia a Dia",
+    "volume": "Único",
+    "ano de lançamento": "1988",
+    "sinopse": "Analisa por que alguns produtos funcionam e outros nos frustram, introduzindo conceitos fundamentais de usabilidade e design centrado no ser humano.",
+    "autor(a)": "Donald A. Norman",
+    "nomeSerie": "Design e Usabilidade",
+    "genero": [
+      "tecnologia",
+      "design",
+      "psicologia"
+    ]
+  },
+  {
+    "titulo": "O Algoritmo Mestre: Como a Busca por Uma Máquina de Aprendizagem irá Refazer Nosso Mundo",
+    "volume": "Único",
+    "ano de lançamento": "2015",
+    "sinopse": "Explora as cinco principais tribos de aprendizado de máquina e a busca pelo algoritmo unificado que pode descobrir todo o conhecimento do mundo.",
+    "autor(a)": "Pedro Domingos",
+    "nomeSerie": "Inteligência Artificial",
+    "genero": [
+      "tecnologia",
+      "ciência de dados",
+      "inteligência artificial"
+    ]
+  },
+  {
+    "titulo": "A Ética Hacker e o Espírito da Era da Informação",
+    "volume": "Único",
+    "ano de lançamento": "2001",
+    "sinopse": "Examina os valores e a cultura que impulsionam os hackers – paixão, liberdade, colaboração social e a ética de acesso aberto e compartilhamento.",
+    "autor(a)": "Pekka Himanen",
+    "nomeSerie": "Cultura Digital",
+    "genero": [
+      "tecnologia",
+      "sociologia",
+      "filosofia"
+    ]
+  },
+  {
+    "titulo": "Sapiens: Uma Breve História da Humanidade",
+    "volume": "Único",
+    "ano de lançamento": "2011",
+    "sinopse": "Traça a história da humanidade desde o surgimento dos Sapiens na África até o presente, explorando como a cognição, agricultura e a revolução científica moldaram nosso mundo.",
+    "autor(a)": "Yuval Noah Harari",
+    "nomeSerie": "Grandes Narrativas Históricas",
+    "genero": [
+      "tecnologia",
+      "história",
+      "ciência"
+    ]
+  },
+  {
+    "titulo": "A Sociedade em Rede (A Era da Informação: Economia, Sociedade e Cultura, Vol. 1)",
+    "volume": "1",
+    "ano de lançamento": "1996",
+    "sinopse": "O primeiro volume da trilogia examina como a tecnologia da informação reestrutura a economia, a sociedade e a cultura global em torno das redes.",
+    "autor(a)": "Manuel Castells",
+    "nomeSerie": "A Era da Informação",
+    "genero": [
+      "tecnologia",
+      "sociologia",
+      "economia"
+    ]
+  },
+    {
+    "titulo": "Ikigai: Os Segredos dos Japoneses para uma Vida Longa e Feliz",
+    "volume": "1",
+    "ano de lançamento": "2016",
+    "sinopse": "Explora o conceito japonês de 'ikigai' – a razão de ser – e como encontrar paixão, missão, vocação e profissão para viver mais e melhor.",
+    "autor(a)": "Héctor García e Francesc Miralles",
+    "nomeSerie": "Filosofia de Vida Japonesa",
+    "genero": [
+      "autoajuda",
+      "filosofia",
+      "bem-estar"
+    ]
+  },
+  {
+    "titulo": "Kaizen: O Segredo Japonês para a Mudança Duradoura",
+    "volume": "2",
+    "ano de lançamento": "2019",
+    "sinopse": "Apresenta o método Kaizen, que foca em melhorias contínuas e pequenas, sem esforço drástico, para alcançar grandes transformações na vida pessoal e profissional.",
+    "autor(a)": "Héctor García e Francesc Miralles",
+    "nomeSerie": "Filosofia de Vida Japonesa",
+    "genero": [
+      "autoajuda",
+      "produtividade",
+      "mudança"
+    ]
+  },
+  {
+    "titulo": "Wabi Sabi: O Segredo Japonês para Aceitar a Imperfeição e Encontrar a Felicidade",
+    "volume": "3",
+    "ano de lançamento": "2020",
+    "sinopse": "Guia prático para incorporar o Wabi Sabi – a arte de apreciar a beleza das imperfeições e a transitoriedade – em todas as áreas da vida.",
+    "autor(a)": "Héctor García e Francesc Miralles",
+    "nomeSerie": "Filosofia de Vida Japonesa",
+    "genero": [
+      "autoajuda",
+      "cultura",
+      "minimalismo"
+    ]
+  },
+  {
+    "titulo": "O Jardim das Cerejeiras em Flor",
+    "volume": "Único",
+    "ano de lançamento": "1904",
+    "sinopse": "Uma melancólica história sobre a aristocracia em declínio em um pequeno vilarejo, focando na família Silva enquanto eles lutam para manter suas terras e tradições em face da modernidade implacável.",
+    "autor(a)": "Helena Alencar",
+    "nomeSerie": "O Jardim das Cerejeiras em Flor",
+    "genero": [
+      "literatura",
+      "clássico",
+      "drama"
+    ]
+  },
+  {
+    "titulo": "A Dança das Marionetes",
+    "volume": "Único",
+    "ano de lançamento": "1958",
+    "sinopse": "Um professor universitário, cansado da futilidade da vida moderna, decide viver um ano isolado, registrando suas observações sobre a liberdade e a hipocrisia social em uma crítica existencialista afiada.",
+    "autor(a)": "Ricardo Vianna",
+    "nomeSerie": "A Dança das Marionetes",
+    "genero": [
+      "drama",
+      "existencialismo",
+      "filosofia"
+    ]
+  },
+  {
+    "titulo": "A Colina dos Ventos Solitários",
+    "volume": "Único",
+    "ano de lançamento": "1870",
+    "sinopse": "Ambientado nas paisagens rurais do século XIX, este romance conta a história de um amor proibido entre herdeiros de fazendas rivais, marcado por segredos de família e tragédias climáticas.",
+    "autor(a)": "Clara Guimarães",
+    "nomeSerie": "A Colina dos Ventos Solitários",
+    "genero": [
+      "romance histórico",
+      "literatura",
+      "drama"
+    ]
+  },
+  {
+    "titulo": "Crime e Castigo",
+    "volume": "Único",
+    "ano de lançamento": "1866",
+    "sinopse": "A história de Raskólnikov, um ex-estudante que comete um assassinato em São Petersburgo e lida com o tormento moral e psicológico de seu ato.",
+    "autor(a)": "Fiódor Dostoiévski",
+    "nomeSerie": "Clássicos Russos",
+    "genero": [
+      "clássico",
+      "filosofia",
+      "drama"
+    ]
+  },
+  {
+    "titulo": "Dom Quixote de La Mancha - Parte 1",
+    "volume": "1",
+    "ano de lançamento": "1605",
+    "sinopse": "Um fidalgo rural, obcecado por histórias de cavalaria, decide se tornar um cavaleiro andante para reviver a glória e a honra medieval.",
+    "autor(a)": "Miguel de Cervantes",
+    "nomeSerie": "Dom Quixote",
+    "genero": [
+      "clássico",
+      "sátira",
+      "aventura"
+    ]
+  },
+  {
+    "titulo": "Dom Quixote de La Mancha - Parte 2",
+    "volume": "2",
+    "ano de lançamento": "1615",
+    "sinopse": "Continuação das desventuras de Dom Quixote e seu escudeiro Sancho Pança, lidando com o fato de suas vidas terem se tornado famosas após o primeiro livro.",
+    "autor(a)": "Miguel de Cervantes",
+    "nomeSerie": "Dom Quixote",
+    "genero": [
+      "clássico",
+      "sátira",
+      "aventura"
+    ]
+  },
+  {
+    "titulo": "As Viagens de Gulliver",
+    "volume": "Único",
+    "ano de lançamento": "1726",
+    "sinopse": "O médico e viajante Lemuel Gulliver visita terras fantásticas, como Lilipute (habitada por minúsculos) e Brobdingnag (habitada por gigantes), satirizando a natureza humana e a política europeia.",
+    "autor(a)": "Jonathan Swift",
+    "nomeSerie": "Clássicos da Literatura Satírica",
+    "genero": [
+      "clássico",
+      "sátira",
+      "fantasia"
+    ]
+  },
+  {
+    "titulo": "Hábitos Atômicos: Um Método Fácil e Comprovado de Criar Bons Hábitos e se Livrar dos Maus",
+    "volume": "Único",
+    "ano de lançamento": "2018",
+    "sinopse": "Apresenta um quadro prático de quatro etapas para melhorar a cada dia, focando em pequenos ajustes (hábitos atômicos) para alcançar grandes resultados.",
+    "autor(a)": "James Clear",
+    "nomeSerie": "Desenvolvimento Pessoal",
+    "genero": [
+      "autoajuda",
+      "produtividade",
+      "psicologia"
+    ]
+  },
+  {
+    "titulo": "O Poder do Hábito: Por Que Fazemos o Que Fazemos na Vida e nos Negócios",
+    "volume": "Único",
+    "ano de lançamento": "2012",
+    "sinopse": "Explora a ciência por trás de como os hábitos se formam e como podem ser mudados, usando exemplos de indivíduos e grandes corporações.",
+    "autor(a)": "Charles Duhigg",
+    "nomeSerie": "Psicologia Comportamental",
+    "genero": [
+      "autoajuda",
+      "negócios",
+      "psicologia"
+    ]
+  },
+  {
+    "titulo": "Mindset: A Nova Psicologia do Sucesso",
+    "volume": "Único",
+    "ano de lançamento": "2006",
+    "sinopse": "A Dra. Carol Dweck apresenta a distinção entre mentalidade fixa (onde as habilidades são imutáveis) e mentalidade de crescimento (onde o sucesso é resultado de esforço e aprendizado).",
+    "autor(a)": "Carol S. Dweck",
+    "nomeSerie": "Psicologia do Desenvolvimento",
+    "genero": [
+      "autoajuda",
+      "sucesso",
+      "psicologia"
+    ]
+  },
+  {
+    "titulo": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+    "volume": "Único",
+    "ano de lançamento": "1989",
+    "sinopse": "Oferece um caminho para a eficácia pessoal e profissional por meio de princípios de justiça, integridade e dignidade humana.",
+    "autor(a)": "Stephen Covey",
+    "nomeSerie": "Liderança e Eficácia",
+    "genero": [
+      "autoajuda",
+      "liderança",
+      "negócios"
+    ]
+  },
+  {
+    "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+    "volume": "Único",
+    "ano de lançamento": "2011",
+    "sinopse": "O ganhador do Prêmio Nobel Daniel Kahneman explica os dois sistemas que conduzem nossos pensamentos: o Sistema 1 (rápido, intuitivo) e o Sistema 2 (lento, lógico).",
+    "autor(a)": "Daniel Kahneman",
+    "nomeSerie": "Economia Comportamental",
+    "genero": [
+      "autoajuda",
+      "psicologia",
+      "ciência"
+    ]
+  },
+  {
+    "titulo": "O Homem Mais Rico da Babilônia",
+    "volume": "Único",
+    "ano de lançamento": "1926",
+    "sinopse": "Apresenta, através de parábolas ambientadas na antiga Babilônia, princípios atemporais sobre educação financeira, poupança e enriquecimento.",
+    "autor(a)": "George S. Clason",
+    "nomeSerie": "Educação Financeira",
+    "genero": [
+      "autoajuda",
+      "finanças",
+      "negócios"
+    ]
+  },
+  {
+    "titulo": "Como Fazer Amigos e Influenciar Pessoas",
+    "volume": "Único",
+    "ano de lançamento": "1936",
+    "sinopse": "Um guia clássico de como lidar com as pessoas, persuadi-las e desenvolver habilidades sociais essenciais para o sucesso pessoal e profissional.",
+    "autor(a)": "Dale Carnegie",
+    "nomeSerie": "Habilidades Sociais",
+    "genero": [
+      "autoajuda",
+      "comunicação",
+      "relacionamentos"
+    ]
+  },
+  {
+    "titulo": "A Coragem de Ser Imperfeito",
+    "volume": "Único",
+    "ano de lançamento": "2010",
+    "sinopse": "Brené Brown discute a vulnerabilidade e a vergonha, mostrando como a aceitação da imperfeição é o caminho para uma vida mais plena e corajosa.",
+    "autor(a)": "Brené Brown",
+    "nomeSerie": "Vulnerabilidade e Coragem",
+    "genero": [
+      "autoajuda",
+      "psicologia",
+      "emocional"
+    ]
+  },
+  {
+    "titulo": "O Pequeno Príncipe",
+    "volume": "Único",
+    "ano de lançamento": 1943,
+    "sinopse": "Um piloto cai com seu avião no deserto do Saara e encontra um pequeno príncipe, que o leva a uma jornada filosófica e poética por planetas que questionam a natureza humana e o sentido da vida.",
+    "autor(a)": "Antoine de Saint-Exupéry",
+    "nomeSerie": "O Pequeno Príncipe",
+    "genero": [
+      "Literatura infantil"
+    ]
+  },
+  {
+    "titulo": "Corte de Espinhos e Rosas",
+    "volume": 1,
+    "ano de lançamento": 2015,
+    "sinopse": "Após matar um lobo na floresta, a caçadora Feyre é arrastada para uma terra mágica que ela só conhecia através de lendas. Lá, ela descobre que seu captor não é um animal, mas Tamlin, um dos letais Grão-Feéricos. Apaixonar-se por ele tem um preço: Feyre deve encontrar uma maneira de quebrar uma antiga maldição ou perderá Tamlin para sempre.",
+    "autor(a)": "Sarah J. Maas",
+    "nomeSerie": "Corte de Espinhos e Rosas",
+    "genero": [
+      "fantasia"
+    ]
+  },
+  {
+    "titulo": "Corte de Névoa e Fúria",
+    "volume": 2,
+    "ano de lançamento": 2016,
+    "sinopse": "Feyre sobreviveu a Amarantha e retornou à Corte Primaveril, mas com um alto preço. Com o coração partido e a alma ferida, ela agora tem os poderes de uma Grã-Feérica. Enquanto navega por uma teia de política, paixão e poder, um mal maior se aproxima, e ela pode ser a chave para detê-lo.",
+    "autor(a)": "Sarah J. Maas",
+    "nomeSerie": "Corte de Espinhos e Rosas",
+    "genero": [
+      "fantasia"
+    ]
+  },
+  {
+    "titulo": "Corte de Asas e Ruína",
+    "volume": 3,
+    "ano de lançamento": 2017,
+    "sinopse": "A guerra se aproxima de Prythian. Feyre retorna à Corte Primaveril para descobrir os planos de Tamlin e do rei invasor. Ela deve jogar um jogo mortal de enganos e traições para proteger seu povo e seu amor, Rhysand. Alianças perigosas são forjadas e o destino de todos está em jogo.",
+    "autor(a)": "Sarah J. Maas",
+    "nomeSerie": "Corte de Espinhos e Rosas",
+    "genero": [
+      "fantasia"
+    ]
+  },
+  {
+    "titulo": "Corte de Gelo e Estrelas",
+    "volume": "Novela",
+    "ano de lançamento": 2018,
+    "sinopse": "Nesta novela, Feyre, Rhys e seus amigos estão ocupados reconstruindo a Corte Noturna e o mundo devastado pela guerra. O Solstício de Inverno finally chegou, mas as sombras do passado ainda assombram a todos. É uma história sobre cura, família e o futuro.",
+    "autor(a)": "Sarah J. Maas",
+    "nomeSerie": "Corte de Espinhos e Rosas",
+    "genero": [
+      "fantasia"
+    ]
+  },
+  {
+    "titulo": "Corte de Chamas Prateadas",
+    "volume": 4,
+    "ano de lançamento": 2021,
+    "sinopse": "Nesta Archeron, irmã de Feyre, luta para encontrar seu lugar no estranho e mortal mundo dos feéricos. Forçada a treinar com o guerreiro Cassian, ela enfrenta seus demônios interiores enquanto uma nova ameaça surge. Juntos, eles devem lutar contra um mal que pode consumir tudo o que amam.",
+    "autor(a)": "Sarah J. Maas",
+    "nomeSerie": "Corte de Espinhos e Rosas",
+    "genero": [
+      "fantasia"
+    ]
+  }
+]
